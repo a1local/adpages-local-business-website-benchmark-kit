@@ -1,0 +1,12 @@
+metric,segment,sample_size,passed,failed,pass_rate,insight
+click_to_call_links,All sites,1000,642,358,64.2,Most sites expose phone intent but many still rely on plain text phone numbers.
+local_business_schema,All sites,1000,389,611,38.9,Structured local business details remain a major gap across service websites.
+visible_mobile_cta,All sites,1000,714,286,71.4,Mobile call-to-action visibility is stronger than schema but still inconsistent.
+form_endpoint_configured,All sites,1000,781,219,78.1,Most forms had a detectable destination or handler in the audited dataset.
+gbp_link_present,All sites,1000,226,774,22.6,Direct Google Business Profile links were uncommon in primary navigation and footer areas.
+core_web_vitals_ready,All sites,1000,441,559,44.1,Performance readiness was below half of audited sites using the defined threshold.
+click_to_call_links,Trades,320,236,84,73.8,Trade sites were more likely to show phone links than the total sample.
+local_business_schema,Trades,320,149,171,46.6,Trade sites outperformed the full sample but schema coverage still left room.
+visible_mobile_cta,Health,210,139,71,66.2,Health sites often had booking CTAs but less consistent sticky mobile actions.
+form_endpoint_configured,Professional services,240,204,36,85.0,Professional service sites had the strongest form configuration pass rate.
+

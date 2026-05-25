@@ -1,0 +1,24 @@
+{
+  "name": "@adpages/local-business-website-benchmark-kit",
+  "version": "0.1.0",
+  "description": "Local-only benchmark report template kit for anonymized local business website QA datasets.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "adpages-benchmark-report": "./bin/adpages-benchmark-report.mjs"
+  },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "generate:sample": "node bin/adpages-benchmark-report.mjs --out .tmp/sample-benchmark-summary.md"
+  },
+  "keywords": [
+    "local-seo",
+    "benchmark",
+    "website-audit",
+    "report-template",
+    "agency-tools"
+  ],
+  "license": "UNLICENSED"
+}
+

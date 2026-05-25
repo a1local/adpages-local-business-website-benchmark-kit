@@ -1,0 +1,36 @@
+{
+  "title": "Local Business Website Benchmark Sample Chart Data",
+  "period": "2026 sample scaffold",
+  "source": "Synthetic aggregate data for template validation only",
+  "charts": [
+    {
+      "id": "all-sites-pass-rate",
+      "type": "bar",
+      "label": "All-sites pass rate by QA metric",
+      "unit": "percent",
+      "series": [
+        { "metric": "Click-to-call links", "passRate": 64.2 },
+        { "metric": "LocalBusiness schema", "passRate": 38.9 },
+        { "metric": "Visible mobile CTA", "passRate": 71.4 },
+        { "metric": "Form endpoint configured", "passRate": 78.1 },
+        { "metric": "GBP link present", "passRate": 22.6 },
+        { "metric": "Core Web Vitals ready", "passRate": 44.1 }
+      ]
+    },
+    {
+      "id": "category-comparison",
+      "type": "grouped-bar",
+      "label": "Selected segment comparison",
+      "unit": "percent",
+      "series": [
+        { "segment": "All sites", "metric": "Click-to-call links", "passRate": 64.2 },
+        { "segment": "Trades", "metric": "Click-to-call links", "passRate": 73.8 },
+        { "segment": "All sites", "metric": "LocalBusiness schema", "passRate": 38.9 },
+        { "segment": "Trades", "metric": "LocalBusiness schema", "passRate": 46.6 },
+        { "segment": "All sites", "metric": "Visible mobile CTA", "passRate": 71.4 },
+        { "segment": "Health", "metric": "Visible mobile CTA", "passRate": 66.2 }
+      ]
+    }
+  ]
+}
+

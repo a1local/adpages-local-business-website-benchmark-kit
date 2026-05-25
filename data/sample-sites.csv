@@ -1,0 +1,10 @@
+site_id,business_category,region_bucket,market_size_bucket,platform_bucket,source_bucket,checked_month
+site-001,Plumbing,Metro,Large,WordPress,manual-audit,2026-04
+site-002,Dental,Metro,Large,Custom,manual-audit,2026-04
+site-003,Electrician,Regional,Small,Wix,manual-audit,2026-04
+site-004,Landscaping,Outer metro,Medium,Squarespace,manual-audit,2026-04
+site-005,Allied health,Regional,Medium,WordPress,manual-audit,2026-04
+site-006,Legal,Metro,Large,Custom,manual-audit,2026-04
+site-007,HVAC,Outer metro,Medium,WordPress,manual-audit,2026-04
+site-008,Pest control,Regional,Small,Shopify,manual-audit,2026-04
+
